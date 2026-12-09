@@ -1,0 +1,20 @@
+# Drawing Review Engine Dependencies
+# Python 3.8+ required
+
+# Core PDF processing
+pymupdf>=1.21.0
+
+# OCR and text recognition
+pytesseract>=0.3.10
+Pillow>=9.0.0
+
+# HTTP requests for Google Sheets / ACC integration
+requests>=2.28.0
+
+# Optional: Alternative OCR engines (comment out if not needed)
+# easyocr>=1.6.0
+# opencv-python>=4.7.0
+
+# Note: Tesseract-OCR executable must be downloaded separately
+# Windows: https://github.com/UB-Mannheim/tesseract/wiki
+# Linux: sudo apt-get install tesseract-ocr tesseract-ocr-eng
