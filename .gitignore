@@ -1,0 +1,35 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test outputs (optional - remove if you want to commit test results)
+sam3a_fresh_test/
+reports/*/takeoff_highlighted_*.pdf  # Remove this line if you want to commit highlighted PDFs
+
+# Cache files
+.cache/
+drawing_register.csv.lock
+
+# Temp files
+*.tmp
+*.bak
+*.pyc
